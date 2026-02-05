@@ -1,0 +1,422 @@
+/* Ayo Game Stylesheet - Wooden Board Theme */
+
+/* === ROOT CONTAINER === */
+.board-view {
+    -fx-background-color: #8b956d;
+}
+
+/* === HEADER BAR === */
+.header-bar {
+    -fx-background-color: #4a4a3a;
+    -fx-padding: 15 40 15 40;
+}
+
+.player-name-human {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7cb342;
+}
+
+.player-name-ai-small {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #9e9e9e;
+}
+
+.score-value {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.score-value-small {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #9e9e9e;
+}
+
+.bowl-icon {
+    -fx-fill: linear-gradient(to bottom, #8b7355, #5d4e37);
+    -fx-stroke: #3d3225;
+    -fx-stroke-width: 1;
+}
+
+/* === TURN INDICATOR BAR === */
+.turn-bar {
+    -fx-background-color: #a4ad7a;
+    -fx-padding: 8 20 8 20;
+}
+
+.turn-label {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4a4a3a;
+}
+
+.turn-label.turn-human {
+    -fx-text-fill: #2e5016;
+}
+
+.turn-label.turn-ai {
+    -fx-text-fill: #6b6b5a;
+}
+
+.turn-label.game-over {
+    -fx-text-fill: #b71c1c;
+}
+
+/* === GAME BOARD === */
+.game-board {
+    -fx-background-color: #a4ad7a;
+    -fx-padding: 15 25 15 25;
+}
+
+.pit-row-ai, .pit-row-human {
+    -fx-background-color: linear-gradient(to bottom, #8b7355, #6d5a45, #5d4e37);
+    -fx-background-radius: 15;
+    -fx-padding: 10 15 10 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 8, 0, 2, 3);
+}
+
+/* === PIT STYLING === */
+.pit-outer {
+    -fx-fill: linear-gradient(to bottom right, #7a6347, #5d4a38, #3d3225);
+    -fx-stroke: #2a2318;
+    -fx-stroke-width: 2;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.5), 10, 0, 2, 2);
+}
+
+.pit-hover {
+    -fx-fill: linear-gradient(to bottom right, #8a7357, #6d5a48, #4d4235);
+    -fx-stroke: #9e9e7a;
+    -fx-stroke-width: 3;
+}
+
+.pit-valid {
+    -fx-stroke: #7cb342;
+    -fx-stroke-width: 3;
+}
+
+.pit-clickable {
+    -fx-cursor: hand;
+}
+
+/* === PIT LABELS === */
+.pit-label {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5a5a4a;
+}
+
+/* === SEEDS === */
+.seed {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 3, 0, 1, 1);
+}
+
+.seed-overflow {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-background-color: rgba(0,0,0,0.5);
+    -fx-background-radius: 8;
+    -fx-padding: 2 5 2 5;
+}
+
+/* === MAIN MENU === */
+.menu-view {
+    -fx-background-color: #8b956d;
+}
+
+.game-title {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 72px;
+    -fx-font-weight: bold;
+    -fx-text-fill: linear-gradient(to bottom, #8b7355, #5d4e37);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 4, 0, 2, 2);
+}
+
+.menu-button {
+    -fx-background-color: linear-gradient(to bottom, #c4b896, #a89a78, #8b8060);
+    -fx-background-radius: 8;
+    -fx-border-color: #6b6050;
+    -fx-border-width: 2;
+    -fx-border-radius: 6;
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3a3a2a;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 2, 3);
+}
+
+.menu-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #d4c8a6, #b8aa88, #9b9070);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 6, 0, 2, 4);
+}
+
+.menu-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #9b9070, #8b8060, #7b7050);
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.3), 4, 0, 1, 1);
+}
+
+/* === SCREEN TITLES === */
+.screen-title {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4a4a3a;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 2, 0, 1, 1);
+}
+
+/* === OPTIONS SCREEN === */
+.options-container {
+    -fx-background-color: rgba(74, 74, 58, 0.9);
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 2, 3);
+}
+
+.option-label {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #a4ad7a;
+}
+
+.option-text-field {
+    -fx-background-color: #f5f5e8;
+    -fx-background-radius: 5;
+    -fx-border-color: #8b956d;
+    -fx-border-radius: 5;
+    -fx-border-width: 2;
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 16px;
+    -fx-padding: 8 12 8 12;
+}
+
+.option-text-field:focused {
+    -fx-border-color: #7cb342;
+}
+
+.difficulty-button {
+    -fx-background-color: #6b6b5a;
+    -fx-background-radius: 5;
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d0d0c0;
+    -fx-cursor: hand;
+}
+
+.difficulty-button:hover {
+    -fx-background-color: #7b7b6a;
+}
+
+.difficulty-button:selected {
+    -fx-background-color: #7cb342;
+    -fx-text-fill: #ffffff;
+}
+
+.option-checkbox {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 16px;
+    -fx-text-fill: #d0d0c0;
+}
+
+.option-checkbox .box {
+    -fx-background-color: #f5f5e8;
+    -fx-border-color: #8b956d;
+    -fx-border-radius: 3;
+}
+
+.option-checkbox:selected .box {
+    -fx-background-color: #7cb342;
+}
+
+/* === HISTORY SCREEN === */
+.stats-section {
+    -fx-background-color: rgba(74, 74, 58, 0.9);
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 1, 2);
+}
+
+.stats-section-title {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #a4ad7a;
+}
+
+.stat-item {
+    -fx-padding: 10;
+}
+
+.stat-value {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.stat-value-large {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7cb342;
+}
+
+.stat-label {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #a0a090;
+}
+
+.stat-total {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #808070;
+}
+
+.stat-win .stat-value {
+    -fx-text-fill: #7cb342;
+}
+
+.stat-loss .stat-value {
+    -fx-text-fill: #e57373;
+}
+
+.stat-draw .stat-value {
+    -fx-text-fill: #ffb74d;
+}
+
+.stat-p1 .stat-value {
+    -fx-text-fill: #7cb342;
+}
+
+.stat-p2 .stat-value {
+    -fx-text-fill: #64b5f6;
+}
+
+.stats-overall {
+    -fx-background-color: rgba(124, 179, 66, 0.2);
+    -fx-background-radius: 10;
+}
+
+.reset-button {
+    -fx-background-color: linear-gradient(to bottom, #e57373, #c62828);
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+}
+
+.reset-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #ef9a9a, #d32f2f);
+}
+
+/* === HOW TO PLAY SCREEN === */
+.instructions-container {
+    -fx-background-color: rgba(74, 74, 58, 0.95);
+    -fx-background-radius: 12;
+}
+
+.instructions-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.instructions-scroll .viewport {
+    -fx-background-color: transparent;
+}
+
+.instructions-scroll .scroll-bar {
+    -fx-background-color: #5a5a4a;
+}
+
+.instruction-section-title {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7cb342;
+    -fx-padding: 10 0 5 0;
+}
+
+.instruction-text {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 15px;
+    -fx-text-fill: #d0d0c0;
+    -fx-line-spacing: 4;
+}
+
+/* === GAME OVER OVERLAY === */
+.game-over-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.75);
+}
+
+.game-over-content {
+    -fx-background-color: linear-gradient(to bottom, #5a5a4a, #4a4a3a);
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 15, 0, 0, 5);
+}
+
+.game-over-title {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 2, 0, 1, 1);
+}
+
+.game-over-title.p1-wins {
+    -fx-text-fill: #7cb342;
+}
+
+.game-over-title.p2-wins {
+    -fx-text-fill: #64b5f6;
+}
+
+.game-over-title.draw {
+    -fx-text-fill: #ffb74d;
+}
+
+.score-box {
+    -fx-padding: 15;
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-background-radius: 10;
+}
+
+.winner-box {
+    -fx-background-color: rgba(124, 179, 66, 0.3);
+    -fx-border-color: #7cb342;
+    -fx-border-radius: 10;
+    -fx-border-width: 2;
+}
+
+.player-name-label {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #a0a090;
+}
+
+.final-score-label {
+    -fx-font-family: "Arial Black", Arial, sans-serif;
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.vs-label {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 18px;
+    -fx-text-fill: #808070;
+}
+
+.play-again-button {
+    -fx-background-color: linear-gradient(to bottom, #8bc34a, #689f38);
+}
+
+.play-again-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #9ccc65, #7cb342);
+}

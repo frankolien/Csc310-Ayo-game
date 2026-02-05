@@ -1,0 +1,9 @@
+com/ayo/model/Board.class
+com/ayo/ai/AIPlayer.class
+com/ayo/ai/AITask.class
+com/ayo/view/BoardView.class
+com/ayo/AyoApplication.class
+com/ayo/model/Move.class
+com/ayo/controller/GameController.class
+com/ayo/view/OptionsView$1.class
+com/ayo/model/Player.class
